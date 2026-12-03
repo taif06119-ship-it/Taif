@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>طيف TAIF</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Rakkas&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+ body{background:#f7e9d8;font-family:Tahoma, Arial, sans-serif;color:#5b0f1a}
+  .top-bar{background:#5b0f1a;display:flex;justify-content:space-between;align-items:center;padding:12px 28px}
+  .logo{color:#fdf3ec;font-size:30px;font-weight:bold;letter-spacing:8px}
+  .nav{display:flex;gap:8px;flex-wrap:wrap}
+  .nav a{color:#fdf3ec;text-decoration:none;font-size:14px;font-weight:bold;padding:7px 16px;border:1.5px solid #fdf3ec;border-radius:20px}
+  .hero{display:flex;gap:40px;padding:35px 40px;max-width:1250px;margin:0 auto;width:100%;align-items:center}
+  .video-box{width:44%;height:520px;border-radius:18px;overflow:hidden;flex-shrink:0;background:#000}
+  .video-box video{width:100%;height:100%;object-fit:cover;display:block}
+  .text-box{width:56%;text-align:center}
+  .text-box h2{font-size:36px;line-height:1.8;font-weight:bold}
+  .divider{display:flex;align-items:center;justify-content:center;gap:10px;margin:20px 0}
+  .divider span{display:block;width:120px;height:1.5px;background:#5b0f1a}
+.text-box p{font-family:'Tajawal', sans-serif;font-size:26px;line-height:1.8;font-weight:500}
+  .social{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:28px}
+  .social span.line{display:block;width:110px;height:1.5px;background:#5b0f1a}
+  .social a{width:42px;height:42px;border:1.5px solid #5b0f1a;border-radius:10px;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:20px;color:#5b0f1a}
+.group-title{text-align:center;margin:10px 0 20px}
+.group-title a{color:#5b0f1a;text-decoration:none;font-family:'Tajawal', sans-serif;font-size:28px;font-weight:700}
+.group-title a:hover{color:#7c1d24}
+  .section{max-width:1250px;margin:0 auto;padding:30px 40px 60px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-bottom:35px}
+.card{ cursor:pointer; }
+.modal{ display:none; position:fixed; inset:0; background:rgba(0,0,0,.6); justify-content:center; align-items:center; z-index:999; padding:15px; }
+.modal.open{ display:flex; }
+.modal-box{ background:#FFF9F2; width:90%; max-width:750px; border-radius:20px; overflow:hidden; display:flex; gap:20px; padding:20px; position:relative; text-align:right; font-family:'Tajawal',sans-serif; }
+.modal-box img{ width:45%; height:320px; object-fit:cover; border-radius:15px; cursor:zoom-in; transition:transform .3s; }
+.modal-box img.zoomed{ transform:scale(1.9); cursor:zoom-out; }
+.modal-box .img-wrap{ overflow:auto; width:45%; display:flex; align-items:center; justify-content:center; }
+.modal-box .img-wrap img{ width:100%; }
+.modal-box h3{ font-family:'Rakkas',serif; color:#5b1116; font-size:35px; margin:0; }
+.modal-box p{ color:#5b1116; line-height:1.8; font-size:18px; }
+.modal-box .price{ color:#D4A373; font-weight:700; font-size:22px; }
+.close{ position:absolute; top:10px; left:15px; font-size:28px; cursor:pointer; color:#5b1116; }
+.order-btn{ background:#5b1116; color:#fff; border:none; padding:12px 25px; border-radius:10px; font-size:17px; cursor:pointer; font-family:'Tajawal',sans-serif; }
+@media(max-width:600px){ .modal-box{ flex-direction:column; } .modal-box img{ width:100%; height:220px; } .modal-box .img-wrap{ width:100%; } }
+  .card{background:#fff;border-radius:16px;overflow:hidden;text-align:center;padding-bottom:14px}
+  .card .img{width:100%;height:220px;background:#f3ddd2;display:flex;align-items:center;justify-content:center;font-size:16px;color:#5b0f1a}
+  .card .img img{width:100%;height:100%;object-fit:cover;display:block}
+  .card .name{font-size:17px;margin:12px 0 4px}
+  .card .price{font-size:15px;font-weight:bold}
+  @media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.hero{flex-direction:column}.video-box,.text-box{width:100%}}
+  .footer{background:#5b0f1a;height:38px}
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="nav">
+    <a href="index.html">الرئيسية</a>
+    <a href="about us.html">About Us</a>
+    <a href="login.html">تسجيل الدخول</a>
+  </div>
+  <div class="logo">طـيـف TAIF</div>
+</div>
+
+<div class="hero">
+  <div class="video-box">
+    <video autoplay muted loop playsinline>
+      <source src="video6.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="text-box">
+    <p class="sub">في طيف، نؤمن أن الجمال يكمن في التفاصيل الصغيرة.<br>كل قطعة تُصنع يدويًا بحب واهتمام، بدايةً من اختيار الخامات وحتى آخر تفصيلة في التصميم.<br>نقدم قطعًا تحمل طابعًا خاصًا، تجمع بين الإبداع والبساطة، لتكون أكثر من مجرد حقيبة.. بل تفصيلة مميزة في حكايتك.<br>TAIF — Art in Every Detail <i class="fa-solid fa-heart"></i></p>
+    <div class="social">
+  <span class="line"></span>
+  <a href="https://facebook.com/taifstudio"><i class="fa-brands fa-facebook-f"></i></a>
+  <a href="https://www.instagram.com/taifstudio.eg"><i class="fa-brands fa-instagram"></i></a>
+  <a href="https://wa.me/201090879164"><i class="fa-brands fa-whatsapp"></i></a>
+  <a href="https://www.tiktok.com/@taifstudio.eg"><i class="fa-brands fa-tiktok"></i></a>
+  <span class="line"></span>
+</div>
+  </div>
+</div>
+
+<div class="section">
+
+<!-- أول مجموعة: تشكيلة همس -->
+<h2 class="group-title"><a href="#">تشكيلة همس</a></h2>
+<div class="grid">
+  <div class="card" onclick="openBag('نور','شنطة سوداء بلمسة ذهبية، أناقة هادية تناسب كل يوم وكل سهرة.','450 جنيه','s7.jpeg')"><div class="img"><img src="s7.jpeg"></div><div class="name">نور</div><div class="price">450</div></div>
+  <div class="card" onclick="openBag('جمان','فخامة الأسود مع قفل ذهبي مميز، شنطة تحسسك إنك لابسة قطعة جواهر.','500 جنيه','s2.jpeg')"><div class="img"><img src="s2.jpeg"></div><div class="name">جمان</div><div class="price">500</div></div>
+  <div class="card" onclick="openBag('بندق','دفء ألوان الخريف في شنطة واحدة، ناعمة، عملية، وتخطف العين من أول نظرة.','750 جنيه','s3.jpeg')"><div class="img"><img src="s3.jpeg"></div><div class="name">بندق</div><div class="price">750</div></div>
+  <div class="card" onclick="openBag('وتين','لونها الهادي وتفاصيلها الذهبية يخلوها رفيقتك في كل مشوار، رقيقة بس حضورها قوي.','500 جنيه','s6.jpeg')"><div class="img"><img src="s6.jpeg"></div><div class="name">وتين</div><div class="price">500</div></div>
+  <div class="card" onclick="openBag('موجة','موجة من الهدوء والرقة، بلون السماء وشالها الناعم، للي بتحب تكون مختلفة.','700 جنيه','s5.jpeg')"><div class="img"><img src="s5.jpeg"></div><div class="name">موجة</div><div class="price">700</div></div>
+  <div class="card" onclick="openBag('ورد','طقم كامل بروح الورد، 3 قطع متناسقة تكمّل أناقتك من أول اليوم لآخره.','1700 جنيه','s4.jpeg')"><div class="img"><img src="s4.jpeg"></div><div class="name">ورد</div><div class="price">1700</div></div>
+</div>
+
+<!-- تاني مجموعة: تشكيلة روح -->
+<h2 class="group-title"><a href="#">تشكيلة روح</a></h2>
+<div class="grid">
+  <div class="card" onclick="openBag('عاج','فخامة اللون العاجي بتصميم راقي، شنطة تحسسك بالهدوء والرقي في كل إطلالة.','900 جنيه','k18.jpeg')"><div class="img"><img src="k18.jpeg"></div><div class="name">عاج</div><div class="price">900</div></div>
+  <div class="card" onclick="openBag('ياسمين','رقة الياسمين في شنطة ناعمة، خفيفة وعملية وتناسب يومك كله.','450 جنيه','k5.jpeg')"><div class="img"><img src="k5.jpeg"></div><div class="name">ياسمين</div><div class="price">450</div></div>
+  <div class="card" onclick="openBag('نسيم','خفيفة زي النسيم، شنطة عملية وألوانها هادية تليق على كل حاجة.','500 جنيه','k1.jpeg')"><div class="img"><img src="k1.jpeg"></div><div class="name">نسيم</div><div class="price">500</div></div>
+  <div class="card" onclick="openBag('مروج','لونها الأخضر الهادي يفكرك بالمروج، شنطة مختلفة وشيك.','500 جنيه','k11.jpeg')"><div class="img"><img src="k11.jpeg"></div><div class="name">مروج</div><div class="price">500</div></div>
+  <div class="card" onclick="openBag('في','أناقة بسيطة بحضور قوي، شنطة في هتكون رفيقتك في كل الخروجات.','700 جنيه','k8.jpeg')"><div class="img"><img src="k8.jpeg"></div><div class="name">في</div><div class="price">700</div></div>
+  <div class="card" onclick="openBag('فيروز','لون الفيروز اللي يخطف العين، شنطة مبهجة وتدي طاقة لأي طقم.','450 جنيه','k14.jpeg')"><div class="img"><img src="k14.jpeg"></div><div class="name">فيروز</div><div class="price">450</div></div>
+ <div class="card" onclick="openBag('لازورد','أزرق ملكي فخم بلمسة ذهبية، شنطة تخطف العين وتخلي إطلالتك فيها وقار وأناقة.','500 جنيه','k17.jpeg')"><div class="img"><img src="k17.jpeg"></div><div class="name">لازورد</div><div class="price">500</div></div>
+  <div class="card" onclick="openBag('وهج','بريق خفيف يخلي إطلالتك فيها وهج، شنطة شيك من غير مبالغة.','500 جنيه','k20.jpeg')"><div class="img"><img src="k20.jpeg"></div><div class="name">وهج</div><div class="price">500</div></div>
+  <div class="card" onclick="openBag('سلسبيل','نعومة وسلاسة في التصميم، شنطة راقية تناسب الشغل والخروج.','650 جنيه','k7.jpeg')"><div class="img"><img src="k7.jpeg"></div><div class="name">سلسبيل</div><div class="price">650</div></div>
+  <div class="card" onclick="openBag('موكا','لون الموكا الدافي اللي يليق على كل حاجة، شنطة عملية وأنيقة.','500 جنيه','k16.jpeg')"><div class="img"><img src="k16.jpeg"></div><div class="name">موكا</div><div class="price">500</div></div>
+  <div class="card" onclick="openBag('سكون','هدوء ورقي في شنطة واحدة، تفاصيلها الناعمة تخليها كلاسيك.','800 جنيه','k6.jpeg')"><div class="img"><img src="k6.jpeg"></div><div class="name">سكون</div><div class="price">800</div></div>
+  <div class="card" onclick="openBag('سحاب','خفيفة وناعمة زي السحاب، شنطة مريحة وشيك في نفس الوقت.','700 جنيه','k3.jpeg')"><div class="img"><img src="k3.jpeg"></div><div class="name">سحاب</div><div class="price">700</div></div>
+  <div class="card" onclick="openBag('ضي','نور خفيف يضيف لإطلالتك، شنطة صغيرة بس حضورها كبير.','800 جنيه','k19.jpeg')"><div class="img"><img src="k19.jpeg"></div><div class="name">ضي</div><div class="price">800</div></div>
+  <div class="card" onclick="openBag('دجى','غموض وأناقة اللون الداكن، شنطة سهرة بامتياز.','500 جنيه','k4.jpeg')"><div class="img"><img src="k4.jpeg"></div><div class="name">دجى</div><div class="price">500</div></div>
+</div>
+
+ <!-- تالت مجموعة: تشكيلة غيم -->
+<h2 class="group-title"><a href="#">تشكيلة غيم</a></h2>
+<div class="grid">
+  <div class="card" onclick="openBag('دلال','دلع وأنوثة في شنطة ناعمة، تفاصيلها الرقيقة تخليها مميزة.','450 جنيه','kr1.jpeg')"><div class="img"><img src="kr1.jpeg"></div><div class="name">دلال</div><div class="price">450</div></div>
+  <div class="card" onclick="openBag('همس','همس الرقة في شنطة كروشيه، ناعمة وهادية وتليق على كل الإطلالات.','800 جنيه','kr4.jpeg')"><div class="img"><img src="kr4.jpeg"></div><div class="name">همس</div><div class="price">800</div></div>
+  <div class="card" onclick="openBag('تلج','بياض التلج ونقاءه، شنطة فخمة وشيك للشتا ولكل وقت.','900 جنيه','kr5.jpeg')"><div class="img"><img src="kr5.jpeg"></div><div class="name">تلج</div><div class="price">900</div></div>
+  <div class="card" onclick="openBag('نغم','نغمة هادية من الألوان، شنطة رقيقة وتكمل أناقتك بهدوء.','700 جنيه','kr3.jpeg')"><div class="img"><img src="kr3.jpeg"></div><div class="name">نغم</div><div class="price">700</div></div>
+</div>
+
+ <!-- رابع مجموعة: تشكيلة سحر -->
+<h2 class="group-title"><a href="#">تشكيلة سحر</a></h2>
+<div class="grid">
+  <div class="card" onclick="openBag('روان','رقي وهدوء، شنطة روان بتفاصيلها الناعمة تديكي إحساس بالفخامة.','800 جنيه','so1.jpeg')"><div class="img"><img src="so1.jpeg"></div><div class="name">روان</div><div class="price">800</div></div>
+  <div class="card" onclick="openBag('زمردة','أخضر الزمرد الفخم، شنطة تخطف العين وتخليكي مميزة في أي مكان.','800 جنيه','so2.jpeg')"><div class="img"><img src="so2.jpeg"></div><div class="name">زمردة</div><div class="price">800</div></div>
+  <div class="card" onclick="openBag('سديم','غموض السديم وسحره، شنطة بألوان هادية وتصميم مختلف.','1000 جنيه','so3.jpeg')"><div class="img"><img src="so3.jpeg"></div><div class="name">سديم</div><div class="price">1000</div></div>
+</div>
+
+ <!-- خامس مجموعة: تشكيلة شوق -->
+<h2 class="group-title"><a href="#">تشكيلة شوق</a></h2>
+<div class="grid">
+  <div class="card" onclick="openBag('شذى','عطر الشذى في شنطة رقيقة، ناعمة ورومانسية وتناسب كل الأوقات.','1000 جنيه','kh1.jpeg')"><div class="img"><img src="kh1.jpeg"></div><div class="name">شذى</div><div class="price">1000</div></div>
+  <div class="card" onclick="openBag('شمس','دفء الشمس وإشراقها، شنطة بلون مبهج يدي طاقة لإطلالتك.','850 جنيه','kh3.jpeg')"><div class="img"><img src="kh3.jpeg"></div><div class="name">شمس</div><div class="price">850</div></div>
+  <div class="card" onclick="openBag('دهب','لمعة الدهب وفخامته، شنطة سهرة تخليكي نجمة المكان.','850 جنيه','kh5.jpeg')"><div class="img"><img src="kh5.jpeg"></div><div class="name">دهب</div><div class="price">850</div></div>
+  <div class="card" onclick="openBag('كرز','أحمر الكرز الجريء والمبهج، شنطة تضيف حيوية لأي طقم.','850 جنيه','kh2.jpeg')"><div class="img"><img src="kh2.jpeg"></div><div class="name">كرز</div><div class="price">850</div></div>
+</div>
+
+</div>
+
+<div class="footer"></div>
+<div class="modal" id="bagModal" onclick="if(event.target==this) closeBag()">
+  <div class="modal-box">
+    <span class="close" onclick="closeBag()">×</span>
+    <div class="img-wrap"><img id="mImg" src="" onclick="this.classList.toggle('zoomed')"></div>
+    <div>
+      <h3 id="mName"></h3>
+      <p id="mDesc"></p>
+      <p class="price" id="mPrice"></p>
+      <button class="order-btn">اطلبيها دلوقتي 🤎</button>
+    </div>
+  </div>
+</div>
+
+<script>
+function openBag(name, desc, price, img){
+  document.getElementById('mName').innerText = name;
+  document.getElementById('mDesc').innerText = desc;
+  document.getElementById('mPrice').innerText = price;
+  document.getElementById('mImg').src = img;
+  document.getElementById('mImg').classList.remove('zoomed');
+  document.getElementById('bagModal').classList.add('open');
+}
+function closeBag(){
+  document.getElementById('bagModal').classList.remove('open');
+  document.getElementById('mImg').classList.remove('zoomed');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>About Us - TAIF</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 30px;
+    background-color:#f7e9d8;
+    font-family: "Rakkas",serif;
+    text-align: center;
+}
+
+h1 {
+    color: #5b1116;
+    font-size: 60px;
+    margin-bottom: 5px;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 0px #e8c9a8;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap; /* غيرتها عشان تنزل تحت بعض في الموبايل */
+    gap: 20px;
+}
+
+.card {
+    background-color: #FFF9F2;
+    width: 23%;
+    min-width: 280px; /* صغرتها من 400 لـ 280 */
+    padding: 12px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px #5b1116;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.card h2 {
+    color: #5b1116;
+    margin: 15px 0;
+    font-size: 26px; /* كبرت الاسم شوية */
+}
+
+.card a {
+    display: block;
+    text-decoration: none;
+    color: #5b1116;
+    margin: 12px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.card a:hover {
+    color: #D4A373;
+}
+</style>
+</head>
+
+<body>
+
+<h1>About Us</h1>
+<p style="color:#D4A373; font-size:20px; letter-spacing:5px; margin-top:0;">✦ TAIF ✦</p>
+
+<div class="container">
+
+    <div class="card">
+        <img src="person1.jpeg" alt="Person 1">
+        <h2>Eman Elmahdy</h2>
+        <a href="https://www.facebook.com/share/1CsXnHicgM/" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com/eman_elmahdy55?utm_source=qr&hvrq=bDY5NTFjZmNtdHVm" target="_blank">Instagram</a>
+    </div>
+
+    <div class="card">
+        <img src="person2.jpeg" alt="Person 2">
+        <h2>Habiba mohammad</h2>
+        <a href="https://www.facebook.com/share/1FgkacbQPA/?mibextid=wwXIfr" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com/habiba_mohamed_x" target="_blank">Instagram</a>
+    </div>
+
+    <div class="card">
+        <img src="person3.jpeg" alt="Person 3">
+        <h2>sohayma Abd El-hamid</h2>
+        <a href="https://www.instagram.com/Ospp109" target="_blank">Instagram</a>
+    </div>
+
+    <div class="card">
+        <img src="person4.jpeg" alt="Person 4">
+        <h2>Jassmin mohammad</h2>
+        <a href="https://www.tiktok.com/@jesy_mohamed?_r=1&_t=ZS-9BrV0UV0eNV" target="_blank">Tik Tok</a>
+    </div>
+
+</div>
+
+</body>
+</html>
